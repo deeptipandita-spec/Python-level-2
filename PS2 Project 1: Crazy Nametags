@@ -1,0 +1,25 @@
+name=input("What is your name?")
+print("Printing every letter in your name, SkibidiPoopRizzler67")
+for i in range(len(name)):
+  print(name[i])
+print("Printing every other letter in your name, SkibidiPoopRizzler67")
+for i in range(0,len(name),2):
+  print(name[i])
+print("Printing every letter in your name backwards, SkibidiPoopRizzler67")
+for i in range(len(name)-1,-1,-1):
+  print(name[i])
+print("Printing every letter in your name using a while loop, SkibidiPoopRizzler67")
+x=0
+while x<len(name):
+  print(name[x])
+  x=x+1
+print("Printing every other letter in your name using a while loop, SkibidiPoopRizzler67")
+x=0
+while x<len(name):
+  print(name[x])
+  x=x+2
+print("Printing every letter in your name backwards using a while loop, SkibidiPoopRizzler67")
+x=len(name)-1
+while x>-1:
+  print(name[x])
+  x=x-1
